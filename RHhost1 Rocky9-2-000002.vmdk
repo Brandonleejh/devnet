@@ -1,0 +1,13 @@
+# Disk DescriptorFile
+version=1
+encoding="windows-1252"
+CID=fffffffe
+parentCID=fffffffe
+createType="twoGbMaxExtentSparse"
+parentFileNameHint="RHhost1 Rocky9-2.vmdk"
+# Extent description
+RW 2097152 SPARSE "RHhost1 Rocky9-2-000002-s001.vmdk"
+
+# The Disk Data Base 
+#DDB
+
